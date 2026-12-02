@@ -58,6 +58,10 @@ Thread IDs already evaluated (locked, unrelated, or already drafted). One per li
 479358858 | 2026-11-28 | unrelated (opened; linking comma-separated cells to another tab) | Linking cells with items separated by a comma to separate cells in another tab
 479577743 | 2026-11-30 | unrelated (title; deleting something from a doc page; post body not readable) | how to delete this from my doc page
 479472348 | 2026-12-01 | unrelated (title; summarising missing dates) | Summary of missing dates
+477331406 | 2026-12-02 | unrelated (opened; title only, post body not readable, no case-change wording) | Slides Presentations
+479851876 | 2026-12-02 | unrelated (title; underscore auto-replacing spaces while typing) | How do I stop underscore from being automatically placed in lieu of spacing between words
+479689005 | 2026-12-02 | unrelated (title; iPhone images not showing on desktop) | the images I've added on my iphone docs arent showing up on my desktop docs
+479720473 | 2026-12-02 | unrelated (title; text disappeared) | all my text disappeared and undo doest work
 
 ## Drafts awaiting approval
 
@@ -140,3 +144,4 @@ Replies drafted by the daily check. Nothing here is posted until Ikhwan approves
 - 2026-11-29: cloud daily check. 4 searches loaded; 0 new threads (all recent ones already seen); 0 drafts.
 - 2026-11-30: cloud daily check. 4 searches loaded; 1 new thread evaluated (screened by title, 'Today' group), unrelated; 0 drafts.
 - 2026-12-01: cloud daily check. 4 searches loaded; 1 new thread evaluated (screened by title, 'Today' group), unrelated; 0 drafts.
+- 2026-12-02: cloud daily check. 4 searches loaded; 4 new threads evaluated (1 opened, 3 screened by title), all unrelated; 0 drafts.
